@@ -1,0 +1,19 @@
+{
+  "name": "influenceflow",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "check": "node --check netlify/functions/api.mjs && node --check netlify/functions/worker.mjs && node --check netlify/functions/lib/core.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "jose": "^6.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^4.2.5"
+  }
+}

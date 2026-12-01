@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c12">
+  <meta name="description" content="InfluenceFlow — creator outreach workspace">
+  <title>InfluenceFlow — Creator Outreach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="InfluenceFlow home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>influence<span class="brand-light">flow</span></span>
+      </a>
+      <div class="workspace-switch">
+        <div class="workspace-avatar">IF</div>
+        <div class="workspace-copy"><strong>Creator workspace</strong><small>Personal workspace</small></div>
+        <span class="chevron">⌄</span>
+      </div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-page="instagram"><span class="nav-icon">◎</span>Instagram account</button>
+        <button class="nav-item" data-page="analyzer"><span class="nav-icon">⌕</span>Reel analyzer</button>
+        <button class="nav-item" data-page="audience"><span class="nav-icon">♧</span>Commenters</button>
+        <button class="nav-item" data-page="campaigns"><span class="nav-icon">◉</span>Campaigns</button>
+        <button class="nav-item" data-page="templates"><span class="nav-icon">▤</span>Message templates</button>
+        <button class="nav-item" data-page="analytics"><span class="nav-icon">⌁</span>Analytics</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✳</div><strong>Need a hand?</strong><p>Learn how supported Instagram workflows work.</p><a href="https://developers.facebook.com/docs/instagram-platform/" target="_blank" rel="noreferrer">Read API guide ↗</a></div>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span>Settings</button>
+        <div class="profile-row"><div class="profile-avatar">G</div><div><strong>Guest workspace</strong><small>Preview mode</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumbs">Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><span class="preview-pill"><i></i> Frontend preview</span><button class="icon-button" aria-label="Notifications">♧</button><div class="top-avatar">G</div></div>
+      </header>
+
+      <section class="page active-page" id="page-overview">
+        <div class="welcome-row"><div><div class="eyebrow">MONDAY, YOUR WORKSPACE</div><h1>Good to see you<span class="period">.</span></h1><p class="subheading">Your creator outreach, organized in one place.</p></div><button class="button button-primary" data-go="analyzer"><span>＋</span> Analyze a Reel</button></div>
+        <div class="notice"><span class="notice-icon">i</span><div><strong>Setup is not connected yet</strong><p>Connect an eligible Instagram professional account to unlock API-backed features. This preview does not access Instagram or send messages.</p></div><button data-go="instagram" class="text-button">Connect account →</button></div>
+        <div class="section-heading"><div><h2>Workspace snapshot</h2><p>Live metrics will appear when your account is connected.</p></div><span class="muted-label">ALL TIME</span></div>
+        <div class="metric-grid">
+          <article class="metric-card"><div class="metric-top"><span>Connected accounts</span><span class="metric-symbol purple">◎</span></div><div class="metric-value">—</div><div class="metric-foot">Not connected</div></article>
+          <article class="metric-card"><div class="metric-top"><span>Reels analyzed</span><span class="metric-symbol blue">▣</span></div><div class="metric-value">—</div><div class="metric-foot">No analysis yet</div></article>
+          <article class="metric-card"><div class="metric-top"><span>Eligible commenters</span><span class="metric-symbol amber">♧</span></div><div class="metric-value">—</div><div class="metric-foot">Requires API access</div></article>
+          <article class="metric-card"><div class="metric-top"><span>Messages sent</span><span class="metric-symbol green">↗</span></div><div class="metric-value">—</div><div class="metric-foot">No messages sent</div></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel getting-started"><div class="panel-title"><div><h2>Get started</h2><p>Three steps to prepare your workspace.</p></div><span class="step-count">0 / 3</span></div>
+            <div class="step-row"><span class="step-number">1</span><div><strong>Connect your Instagram</strong><p>Authorize through Meta. Never share your password.</p></div><button class="small-button" data-go="instagram">Set up</button></div>
+            <div class="step-row"><span class="step-number">2</span><div><strong>Check Reel eligibility</strong><p>Analyze content your connected account is permitted to access.</p></div><button class="small-button" data-go="analyzer">Explore</button></div>
+            <div class="step-row"><span class="step-number">3</span><div><strong>Create your first campaign</strong><p>Review recipients and approve a compliant campaign.</p></div><button class="small-button" data-go="campaigns">Create</button></div>
+          </article>
+          <article class="panel activity-panel"><div class="panel-title"><div><h2>Recent activity</h2><p>Updates from your workspace.</p></div><span class="live-dot">● Live</span></div><div class="empty-state"><div class="empty-art"><span>✧</span></div><strong>It's quiet in here</strong><p>Your Reel analyses and campaign activity will show up here.</p></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-instagram">
+        <div class="page-heading"><div class="eyebrow">ACCOUNT CONNECTION</div><h1>Instagram account<span class="period">.</span></h1><p class="subheading">Securely authorize the account you manage.</p></div>
+        <div class="connect-card"><div class="instagram-orb">◎</div><div class="connect-copy"><span class="status-chip neutral">Not connected</span><h2>Connect your professional account</h2><p>Use Meta's official authorization flow. InfluenceFlow will never ask for or store your Instagram password.</p><ul><li>Authorization is handled by Meta</li><li>Only requested permissions are used</li><li>You can disconnect access later</li></ul><button class="button button-primary" id="connectButton">Connect with Instagram</button><button class="small-button hidden" id="disconnectButton" type="button">Disconnect account</button><small class="disabled-note" id="instagramStatus">Sign in and configure Meta credentials to connect.</small></div></div>
+        <div class="info-box"><strong>Why a professional account?</strong><p>Instagram API capabilities depend on account type, permissions, app review and Meta's current platform rules.</p><a href="https://developers.facebook.com/docs/instagram-platform/" target="_blank" rel="noreferrer">View Instagram Platform documentation ↗</a></div>
+      </section>
+
+      <section class="page" id="page-analyzer">
+        <div class="page-heading"><div class="eyebrow">AUDIENCE DISCOVERY</div><h1>Reel analyzer<span class="period">.</span></h1><p class="subheading">Check whether a Reel's comments are accessible through Meta's official APIs.</p></div>
+        <div class="panel analyzer-panel"><label for="reelUrl">Instagram Reel URL</label><div class="url-input-wrap"><span>↗</span><input id="reelUrl" type="url" placeholder="https://www.instagram.com/reel/..." autocomplete="url"><button class="button button-primary" id="analyzeButton">Check Reel</button></div><div class="input-hint">Paste a public Reel link. A public URL does not guarantee API access.</div><div class="result-box hidden" id="analyzeResult" role="status"></div></div>
+        <div class="info-box warning-box"><strong>Access limitation</strong><p>Meta does not provide unrestricted comment access to every public Reel. Third-party Reel comments cannot be scraped or accessed by bypassing permissions. This checker validates the URL format only; live API eligibility checks require the backend integration.</p></div>
+        <div class="panel"><div class="panel-title"><div><h2>Recent analyses</h2><p>Reels checked in this workspace.</p></div></div><div class="table-empty">No Reels analyzed yet.</div></div>
+      </section>
+
+      <section class="page" id="page-audience">
+        <div class="page-heading"><div class="eyebrow">YOUR AUDIENCE</div><h1>Commenters<span class="period">.</span></h1><p class="subheading">Manage commenter records returned by authorized API access.</p></div>
+        <div class="panel"><div class="table-toolbar"><div class="search-wrap">⌕ <input placeholder="Search usernames" disabled aria-label="Search usernames"></div><span class="muted-label">0 RECORDS</span></div><div class="table-empty"><div class="empty-art"><span>♧</span></div><strong>No commenters yet</strong><p>Analyze an eligible Reel to see permitted commenter data here.</p><button class="button button-secondary" data-go="analyzer">Open Reel analyzer</button></div></div>
+      </section>
+
+      <section class="page" id="page-campaigns">
+        <div class="page-heading page-heading-row"><div><div class="eyebrow">OUTREACH WORKFLOW</div><h1>Campaigns<span class="period">.</span></h1><p class="subheading">Prepare, review and approve eligible messaging campaigns.</p></div><button class="button button-primary" id="newCampaign">＋ New campaign</button></div>
+        <div class="metric-grid compact-metrics"><article class="metric-card"><div class="metric-top"><span>Drafts</span><span class="metric-symbol purple">▤</span></div><div class="metric-value">0</div></article><article class="metric-card"><div class="metric-top"><span>In progress</span><span class="metric-symbol blue">◷</span></div><div class="metric-value">0</div></article><article class="metric-card"><div class="metric-top"><span>Completed</span><span class="metric-symbol green">✓</span></div><div class="metric-value">0</div></article><article class="metric-card"><div class="metric-top"><span>Needs review</span><span class="metric-symbol amber">!</span></div><div class="metric-value">0</div></article></div>
+        <div class="panel campaign-composer hidden" id="campaignComposer"><label for="campaignName">Campaign name</label><input id="campaignName" maxlength="100" placeholder="e.g. Reel comment follow-up"><label for="campaignReel">Analyzed Reel</label><select id="campaignReel"><option value="">Choose an analyzed Reel</option></select><label for="campaignMessage">Private reply message</label><textarea id="campaignMessage" maxlength="1000" rows="4" placeholder="Write a relevant, respectful reply to the comment..."></textarea><p class="input-hint">One private reply per eligible comment, subject to Meta messaging rules. Approval queues replies; it does not guarantee delivery.</p><button class="button button-primary" id="saveCampaign">Save draft</button></div><div class="panel" id="campaignList"><div class="table-empty"><div class="empty-art"><span>◉</span></div><strong>No campaigns created</strong><p>Create a draft after analyzing a Reel you own or manage through your connected professional account.</p><button class="button button-secondary" id="emptyCreate">Create a draft</button></div></div>
+      </section>
+
+      <section class="page" id="page-templates">
+        <div class="page-heading"><div class="eyebrow">MESSAGE LIBRARY</div><h1>Message templates<span class="period">.</span></h1><p class="subheading">Keep your outreach clear, relevant and respectful.</p></div>
+        <div class="panel template-panel"><div class="empty-state"><div class="empty-art"><span>▤</span></div><strong>No saved templates</strong><p>Create and save templates when campaign services are configured.</p><button class="button button-secondary" disabled>Template editor coming with backend</button></div></div>
+      </section>
+
+      <section class="page" id="page-analytics">
+        <div class="page-heading"><div class="eyebrow">PERFORMANCE</div><h1>Analytics<span class="period">.</span></h1><p class="subheading">Understand campaign performance using verified platform events.</p></div>
+        <div class="panel"><div class="empty-state"><div class="empty-art"><span>⌁</span></div><strong>Analytics will appear here</strong><p>No campaign data is available yet. We won't display invented metrics.</p></div></div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-heading"><div class="eyebrow">PREFERENCES</div><h1>Settings<span class="period">.</span></h1><p class="subheading">Manage your workspace and privacy preferences.</p></div>
+        <div class="panel settings-list"><div class="setting-row"><div><strong>Workspace profile</strong><p>Workspace name and account details.</p></div><span class="setting-value">Guest preview</span></div><div class="setting-row"><div><strong>Connected services</strong><p>Manage authorized Instagram connections.</p></div><button class="small-button" data-go="instagram">Manage</button></div><div class="setting-row"><div><strong>Privacy and data</strong><p>Data export, retention and deletion controls.</p></div><span class="status-chip neutral">Not configured</span></div><div class="setting-row"><div><strong>Security</strong><p>Authentication and session controls.</p></div><span class="status-chip neutral">Preview mode</span></div></div>
+      </section>
+      <footer class="footer"><span>© 2026 InfluenceFlow</span><span>Built for thoughtful creator outreach</span><a href="https://developers.facebook.com/docs/instagram-platform/" target="_blank" rel="noreferrer">Instagram API policies ↗</a></footer>
+    </main>
+  </div>
+  <div class="auth-layer" id="authLayer" hidden><div class="auth-card"><div class="brand-mark">IF</div><div class="eyebrow">INFLUENCEFLOW WORKSPACE</div><h2>Sign in to continue</h2><p>Create a workspace to securely connect your Instagram account and manage campaigns.</p><form id="authForm"><label for="authName">Name</label><input id="authName" autocomplete="name" placeholder="Your name"><label for="authEmail">Email</label><input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"><label for="authPassword">Password</label><input id="authPassword" type="password" minlength="10" required autocomplete="current-password" placeholder="At least 10 characters"><div class="auth-error" id="authError" role="alert"></div><button class="button button-primary" id="authSubmit" type="submit">Sign in</button></form><button class="text-button auth-switch" id="authSwitch" type="button">New here? Create an account</button><button class="text-button auth-preview" id="authPreview" type="button">Continue in preview mode</button></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
